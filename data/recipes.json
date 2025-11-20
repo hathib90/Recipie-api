@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1763616053964",
+    "title": "Pasta",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "salt"
+    ],
+    "instructions": "Boil pasta. Add sauce.",
+    "cookTime": "20 mins",
+    "difficulty": "medium",
+    "createdAt": "2025-11-20T05:20:53.964Z"
+  }
+]
